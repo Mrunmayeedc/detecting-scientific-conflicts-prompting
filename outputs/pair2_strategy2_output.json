@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A argues that standard attention weights do not provide meaningful explanations of model predictions, whereas Paper B argues that attention mechanisms can still provide useful explanations when evaluated using alternative diagnostic methods that consider the entire model.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Both papers investigate whether attention weights can explain model predictions, but they disagree primarily on how explainability should be evaluated. Paper A uses experiments involving correlations with gradient-based feature importance and alternative attention distributions producing equivalent predictions, concluding that attention is generally unreliable as an explanation. Paper B challenges these evaluation assumptions and proposes four alternative tests, arguing that attention can provide meaningful interpretability in RNN models. Their disagreement is therefore largely methodological and partly related to the definition of explanation, rather than a straightforward contradiction based on identical experimental conditions."
+}

@@ -1,0 +1,21 @@
+{
+    "pair_id": "pair3",
+    "domain": "Artificial Intelligence / LLM Reasoning",
+    "paper_a": {
+        "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+        "authors": "Aman Madaan et al.",
+        "year": 2023,
+        "doi_or_url": "https://arxiv.org/abs/2303.17651"
+    },
+    "paper_b": {
+        "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+        "authors": "Jie Huang et al.",
+        "year": 2024,
+        "doi_or_url": "https://arxiv.org/abs/2310.01798"
+    },
+    "conflicting_claim": "Whether large language models can improve their initial responses through self-generated feedback without external feedback.",
+    "conflict_type": "definition_scope_mismatch",
+    "evidence_a": "Madaan et al. introduce SELF-REFINE, where the same LLM generates an initial response, provides feedback and iteratively refines the response. They report improvements across seven diverse tasks.",
+    "evidence_b": "Huang et al. investigate intrinsic self-correction without external feedback. They report that LLMs struggle to correct their reasoning and that performance can sometimes degrade after self-correction.",
+    "explanation": "Madaan et al. demonstrate that iterative self-feedback and refinement can improve outputs across several different tasks. Huang et al. find that intrinsic self-correction without external feedback often fails to improve reasoning and can sometimes decrease performance. The findings differ partly because the papers investigate different settings: general output refinement and intrinsic reasoning self-correction."
+}

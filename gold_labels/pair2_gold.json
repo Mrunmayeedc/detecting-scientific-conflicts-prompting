@@ -1,0 +1,21 @@
+{
+    "pair_id": "pair2",
+    "domain": "Natural Language Processing / Explainable AI",
+    "paper_a": {
+        "title": "Attention is not Explanation",
+        "authors": "Sarthak Jain and Byron C. Wallace",
+        "year": 2019,
+        "doi_or_url": "https://doi.org/10.18653/v1/N19-1357"
+    },
+    "paper_b": {
+        "title": "Attention is not not Explanation",
+        "authors": "Sarah Wiegreffe and Yuval Pinter",
+        "year": 2019,
+        "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+    },
+    "conflicting_claim": "Whether attention weights can provide meaningful explanations of neural network predictions.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Jain and Wallace report that learned attention weights are frequently uncorrelated with gradient-based measures of feature importance. They also show that different attention distributions can produce equivalent predictions.",
+    "evidence_b": "Wiegreffe and Pinter challenge the assumptions underlying the previous evaluation. They propose four alternative tests and argue that attention mechanisms can provide meaningful interpretations under appropriate evaluation conditions.",
+    "explanation": "Jain and Wallace argue that attention weights should not be treated as meaningful explanations because they may not reliably reflect feature importance or model predictions. Wiegreffe and Pinter challenge the evaluation assumptions behind this conclusion and propose alternative tests that support the usefulness of attention in certain settings. The disagreement is mainly about the methodology and criteria used to evaluate explainability."
+}

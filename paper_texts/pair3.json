@@ -1,0 +1,18 @@
+{
+    "pair_id": "pair3",
+    "domain": "Artificial Intelligence / LLM Reasoning",
+    "paper_a": {
+        "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+        "authors": "Aman Madaan et al.",
+        "year": 2023,
+        "doi_or_url": "https://arxiv.org/abs/2303.17651"
+    },
+    "paper_b": {
+        "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+        "authors": "Jie Huang et al.",
+        "year": 2024,
+        "doi_or_url": "https://arxiv.org/abs/2310.01798"
+    },
+    "paper_a_text": "\n        Like humans, large language models (LLMs) do not always generate the best\n        output on their first try. Motivated by how humans refine their written text, we\n        introduce SELF-REFINE, an approach for improving initial outputs from LLMs\n        through iterative feedback and refinement. The main idea is to generate an initial\n        output using an LLM; then, the same LLM provides feedback for its output and\n        uses it to refine itself, iteratively. SELF-REFINE does not require any supervised\n        training data, additional training, or reinforcement learning, and instead uses a\n        single LLM as the generator, refiner and the feedback provider. We evaluate\n        SELF-REFINE across 7 diverse tasks, ranging from dialog response generation\n        to mathematical reasoning, using state-of-the-art (GPT-3.5 and GPT-4) LLMs.\n        Across all evaluated tasks, outputs generated with SELF-REFINE are preferred by\n        humans and automatic metrics over those generated with the same LLM using\n        conventional one-step generation, improving by approximately 20 percent\n        absolute on average in task performance. Our work demonstrates that even\n        state-of-the-art LLMs like GPT-4 can be further improved at test-time using our\n        simple, standalone approach.\n        ",
+    "paper_b_text": "\n        Large Language Models (LLMs) have emerged as a groundbreaking technology\n        with their unparalleled text generation capabilities across various applications.\n        Nevertheless, concerns persist regarding the accuracy and appropriateness of their\n        generated content. A contemporary methodology, self-correction, has been\n        proposed as a remedy to these issues. Building upon this premise, this paper\n        critically examines the role and efficacy of self-correction within LLMs, shedding\n        light on its true potential and limitations. Central to our investigation is the notion\n        of intrinsic self-correction, whereby an LLM attempts to correct its initial responses\n        based solely on its inherent capabilities, without the crutch of external feedback.\n        In the context of reasoning, our research indicates that LLMs struggle to self-\n        correct their responses without external feedback, and at times, their performance\n        even degrades after self-correction. Drawing from these insights, we offer\n        suggestions for future research and practical applications in this field.\n        "
+}

@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Whether LLMs can reliably improve their initial responses through self-correction using their own capabilities without external feedback.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "Paper A demonstrates that SELF-REFINE improves LLM outputs through iterative feedback and refinement, using the same LLM as the generator, feedback provider, and refiner. Paper B argues that intrinsic self-correction without external feedback often fails to improve reasoning performance and can even degrade it. The disagreement is primarily due to differences in scope and methodology: Paper A uses an iterative feedback-based refinement framework across seven diverse tasks, whereas Paper B specifically investigates intrinsic self-correction in reasoning. Therefore, their findings are not necessarily contradictory because they examine different forms of self-correction."
+}

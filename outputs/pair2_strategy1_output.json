@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A claims that standard attention weights do not provide meaningful explanations of model predictions, while Paper B argues that attention can provide meaningful explanations when evaluated using alternative tests that account for the entire model and the definition of explanation.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A evaluates attention weights using correlations with gradient-based feature importance and prediction equivalence under different attention distributions, concluding that attention is unreliable as an explanation. Paper B challenges the assumptions and evaluation methods used by Paper A, proposing four alternative tests that consider model components, random seed variation, pretrained representations, and adversarial attention. The disagreement primarily concerns how attention-based explanations should be evaluated and what constitutes a valid explanation, rather than a direct contradiction in experimental results."
+}

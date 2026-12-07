@@ -1,0 +1,7 @@
+file,valid_json,required_fields_present,valid_conflict_type,explanation_present
+pair1_strategy1_output.json,True,True,True,True
+pair1_strategy2_output.json,True,True,True,True
+pair2_strategy1_output.json,True,True,True,True
+pair2_strategy2_output.json,True,True,True,True
+pair3_strategy1_output.json,True,True,True,True
+pair3_strategy2_output.json,True,True,True,True

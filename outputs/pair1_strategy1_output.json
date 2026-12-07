@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A claims that current RLVR training does not genuinely expand LLM reasoning capabilities beyond patterns already present in the base model, whereas Paper B claims that prolonged RL training (ProRL) can discover novel reasoning strategies inaccessible to the base model, even under extensive sampling.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Both papers investigate whether reinforcement learning with verifiable rewards can expand the reasoning capability boundaries of LLMs. Paper A finds that RLVR primarily improves sampling efficiency without introducing fundamentally new reasoning patterns, with base models outperforming RL-trained models at large pass@k values. In contrast, Paper B demonstrates that prolonged RL training can uncover previously inaccessible reasoning strategies and consistently outperform base models across pass@k evaluations, indicating genuine capability expansion."
+}

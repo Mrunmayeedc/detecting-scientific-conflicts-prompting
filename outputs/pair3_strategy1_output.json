@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A claims that LLMs can reliably improve their initial outputs through iterative self-feedback and refinement without external feedback or additional training, while Paper B argues that LLMs struggle to correct their own reasoning without external feedback and may even perform worse after self-correction.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "Paper A evaluates SELF-REFINE, a structured iterative process involving explicit feedback generation and refinement by the same LLM across seven diverse tasks. Paper B specifically investigates intrinsic self-correction in reasoning, where models attempt to correct their responses using only their inherent capabilities. The apparent disagreement partly arises from differences in the definition of self-correction, task scope, and evaluation settings rather than directly contradictory findings."
+}

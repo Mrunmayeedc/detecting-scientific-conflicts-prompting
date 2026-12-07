@@ -1,0 +1,7 @@
+pair_id,strategy,conflict_type_correct,claim_correct,explanation_quality,failure_notes
+pair1,strategy1,0,1,4,The model identified the disagreement but classified it as contradictory_results instead of the gold-label methodological_disagreement category.
+pair1,strategy2,1,1,5,
+pair2,strategy1,1,1,5,
+pair2,strategy2,1,1,5,
+pair3,strategy1,1,1,5,
+pair3,strategy2,1,1,5,

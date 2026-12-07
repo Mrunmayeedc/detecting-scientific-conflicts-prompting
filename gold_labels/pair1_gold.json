@@ -1,0 +1,21 @@
+{
+    "pair_id": "pair1",
+    "domain": "Artificial Intelligence / Large Language Models",
+    "paper_a": {
+        "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+        "authors": "Yang Yue et al.",
+        "year": 2025,
+        "doi_or_url": "https://arxiv.org/abs/2504.13837"
+    },
+    "paper_b": {
+        "title": "ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models",
+        "authors": "Mingjie Liu et al.",
+        "year": 2025,
+        "doi_or_url": "https://arxiv.org/abs/2505.24864"
+    },
+    "conflicting_claim": "Whether reinforcement learning can genuinely expand the reasoning capability boundaries of LLMs beyond what is already possible with the base model.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Yue et al. report that current RLVR training mainly improves sampling efficiency and rarely produces fundamentally new reasoning patterns. Their abstract reports that base models can achieve higher pass@k at large sampling values.",
+    "evidence_b": "Liu et al. report that prolonged RL training using ProRL can uncover novel reasoning strategies that are inaccessible to base models, including under extensive sampling.",
+    "explanation": "The papers reach different conclusions about whether RL can expand the reasoning boundaries of LLMs. Yue et al. argue that current RLVR methods mainly improve sampling efficiency, while Liu et al. show that prolonged RL with their ProRL methodology can uncover new reasoning strategies. Differences in training duration, methodology and task setup may explain the findings."
+}
